@@ -21,4 +21,5 @@ int main(){
 
     unsigned int ans = solve(n);
 
+    cout << ans << endl;
 }
